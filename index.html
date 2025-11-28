@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Algoritmos de Ordenamento</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Algoritmos de Ordenamento</h1>
+    <p>Digite uma sequência de números separados por vírgula (ex: 5,3,8,1,9)</p>
+  </header>
+
+  <main>
+    <div class="controls">
+      <label for="inputSeq">Sequência:</label>
+      <input id="inputSeq" placeholder="5,3,8,1,9" />
+      <div class="buttons">
+        <button id="btnBubble">Executar Bubble Sort</button>
+        <button id="btnSelection">Executar Selection Sort</button>
+        <button id="btnInsertion">Executar Insertion Sort</button>
+        <button id="btnMerge">Executar Merge Sort</button>
+        <button id="btnClear">Limpar</button>
+      </div>
+    </div>
+
+    <section class="output">
+      <div class="box">
+        <h2>Lista original</h2>
+        <pre id="original">—</pre>
+      </div>
+      <div class="box">
+        <h2>Resultado ordenado</h2>
+        <pre id="sorted">—</pre>
+      </div>
+    </section>
+
+    <section class="notes">
+      <p>Dica: você pode testar com números repetidos, negativos e espaços. O app trata entradas inválidas e mostra mensagens.</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
